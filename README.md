@@ -4,8 +4,8 @@
 
 ## 开始使用
 
-把此仓库下载到支持 SKILL.md 的助手的技能目录中，文件夹命名为 zhiheng-cover。
-Codex 用户可以放在 ~/.codex/skills/zhiheng-cover/，重新载入技能后输入「用 $zhiheng-cover 开始制作封面」。
+把此仓库下载到支持 SKILL.md 的助手的技能目录中，文件夹命名为 fengmian-zhiheng。
+Codex 用户可以放在 ~/.codex/skills/fengmian-zhiheng/，重新载入技能后输入「用 $fengmian-zhiheng 开始制作封面」。
 也可以把 SKILL.md 的内容交给支持图片生成的 AI 助手使用。
 
 ## 制作流程

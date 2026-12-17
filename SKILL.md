@@ -1,5 +1,5 @@
 ---
-name: zhiheng-cover
+name: fengmian-zhiheng
 description: 通过六步提问流程制作短视频封面，支持真人照片、素材图上传、文案选择、四种构图和多版生成。
 ---
 # 之恒 · 封面
